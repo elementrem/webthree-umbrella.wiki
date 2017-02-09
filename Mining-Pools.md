@@ -8,3 +8,5 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 [https://aikapool.com/ele](https://aikapool.com/ele) by AikaPool
 
 [http://ele.miners-zone.net](http://ele.miners-zone.net) by ExEric3
+
+[http://ele.mypool.su/](http://ele.mypool.su/)
