@@ -9,4 +9,4 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://ele.miners-zone.net](http://ele.miners-zone.net) by ExEric3
 
-[http://elementrem.mastermining.net] by Master mining
+[http://elementrem.mastermining.net](http://elementrem.mastermining.net) by Master mining
