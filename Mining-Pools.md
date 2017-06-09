@@ -7,6 +7,6 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://elementrem.mastermining.net](http://elementrem.mastermining.net) by Master mining
 
-[http://ele.mole-pool.net:84/#/] (http://ele.mole-pool.net:84/#/)
+[http://ele.mole-pool.net:84/#/](http://ele.mole-pool.net:84/#/)
 
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
