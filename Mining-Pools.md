@@ -9,4 +9,6 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://ele.mole-pool.net:84/#/](http://ele.mole-pool.net:84/#/)
 
+[http://clona.ru:4003](http://clona.ru:4003)
+
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
