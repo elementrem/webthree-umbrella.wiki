@@ -11,4 +11,8 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://clona.ru:4003](http://clona.ru:4003)
 
+[http://ele.pool.sexy/](http://ele.pool.sexy/)
+
+[http://elepool.xyz/](http://elepool.xyz/)
+
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
