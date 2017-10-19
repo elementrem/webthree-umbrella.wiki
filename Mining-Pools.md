@@ -13,8 +13,8 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://ele.pool.sexy/](http://ele.pool.sexy/)
 
-[http://elepool.xyz/](http://elepool.xyz/)
-
 [http://ele.coinminer.space](http://ele.coinminer.space)
+
+[https://ele.cryptomach.com/#/](ele.cryptomach.com)
 
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
