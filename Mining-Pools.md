@@ -15,6 +15,6 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [http://ele.coinminer.space](http://ele.coinminer.space)
 
-[https://ele.cryptomach.com/#/](ele.cryptomach.com)
+[https://ele.cryptomach.com](https://ele.cryptomach.com)
 
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
