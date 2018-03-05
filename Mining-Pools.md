@@ -17,6 +17,6 @@ Mining Pools - (There is no correlation between pool and Elementrem dev)
 
 [https://ele.cryptomach.com](https://ele.cryptomach.com)
 
-[http://www.firepool.ru](http://www.firepool.ru)
+[http://www.firepool.ru](http://ele.firepool.ru/)
 
 If you want to add a pool, please send email to elementrem@gmail.com or write to the community.
